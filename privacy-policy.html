@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gryp — Privacy Policy / Политика конфиденциальности</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --card: #f6f7f9;
+      --text: #111418;
+      --muted: #5a6270;
+      --accent: #f97316;
+      --border: #e2e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #171a21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #262b35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 1.65rem; margin: 0; }
+    h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    .lang-switch button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-switch button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Gryp — Privacy Policy</h1>
+        <div class="muted">Last updated / Обновлено: December 23, 2026</div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-ru" onclick="setLang('ru')">RU</button>
+      </div>
+    </header>
+
+    <main data-lang="en" class="active">
+      <div class="card">
+        <strong>Summary:</strong> Gryp is a local-first workout tracker. We do not run user-tracking servers, do not show ads, and do not sell your personal or health data.
+      </div>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>Workouts, exercise sets, custom exercises, training programs, body measurements, and app settings are stored locally on your device (Room on Android, SwiftData / UserDefaults on iOS). Your optional Gemini API key is stored in encrypted platform storage (Android Keystore / iOS Keychain).</p>
+
+      <h2>2. Health Connect (Android) &amp; Apple HealthKit (iOS)</h2>
+      <p>With your explicit permission, Gryp accesses only the health and fitness data needed for training logs, heart-rate zones, recovery metrics, and progress charts:</p>
+      <ul>
+        <li><strong>Write:</strong> exercise sessions, active and total calories burned, heart rate, cardio distance/speed/steps, body weight, and body fat percentage.</li>
+        <li><strong>Read:</strong> exercise sessions (external workouts), heart rate variability (HRV), resting heart rate, and body weight. On Android, optional background read and extended history read keep recovery charts up to date when enabled by the user.</li>
+      </ul>
+      <p><strong>Google Health Connect Limited Use:</strong> The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements. Health data is never sold, used for advertising, transferred to data brokers, or shared with third parties except as explicitly initiated by the user below.</p>
+
+      <h2>3. Optional AI Coach (Bring Your Own Key)</h2>
+      <p>If you choose to enter your own Google Gemini API key and use the AI coach or program/equipment scanner, your prompt (and optionally summarized workout/recovery metrics or a selected photo) is sent directly from your device to the Google Gemini API under Google's terms. Gryp does not operate an intermediate server or store your API key or prompts. On supported iOS devices, on-device Apple Intelligence processing does not leave your device.</p>
+
+      <h2>4. Camera &amp; Photo Library</h2>
+      <p>Camera and photo library access are used solely when you scan gym equipment, import a workout program photo, or attach a progress photo. Photos are not uploaded to any Gryp server.</p>
+
+      <h2>5. Data Control &amp; Deletion</h2>
+      <ul>
+        <li>You can revoke Health Connect / Apple HealthKit, camera, or photo permissions at any time in your device system settings.</li>
+        <li>You can delete workouts, measurements, and programs inside the app or remove all local data by uninstalling Gryp.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Gryp is not directed to children under 13, and we do not knowingly collect personal data from children.</p>
+
+      <h2>7. Contact</h2>
+      <p>For privacy questions or requests, contact: <strong>mar4_39@mail.ru</strong>.</p>
+    </main>
+
+    <main data-lang="ru">
+      <div class="card">
+        <strong>Коротко:</strong> Gryp — локальное приложение для учёта тренировок. Мы не используем серверы аналитики, не показываем рекламу и не продаём ваши личные или медицинские данные.
+      </div>
+
+      <h2>1. Локальное хранение данных</h2>
+      <p>Тренировки, подходы, пользовательские упражнения, программы, замеры тела и настройки хранятся локально на вашем устройстве (Room на Android, SwiftData / UserDefaults на iOS). Ваш личный ключ Gemini API (при использовании) хранится в защищённом системном хранилище (Android Keystore / iOS Keychain).</p>
+
+      <h2>2. Health Connect (Android) и Apple HealthKit (iOS)</h2>
+      <p>Только с вашего явного согласия Gryp запрашивает доступ к данным здоровья, необходимым для дневника тренировок, пульсовых зон, оценки восстановления и графиков прогресса:</p>
+      <ul>
+        <li><strong>Запись:</strong> тренировочные сессии, активные и общие калории, пульс, дистанция/скорость/шаги кардио-тренировок, вес тела и процент жира.</li>
+        <li><strong>Чтение:</strong> внешние тренировки, вариабельность сердечного ритма (HRV), пульс в покое и вес тела. На Android при вашем согласии также могут использоваться фоновое чтение и чтение истории старше 30 дней для актуализации графиков.</li>
+      </ul>
+      <p><strong>Limited Use (Google Health Connect):</strong> Использование данных, полученных из Health Connect, строго соответствует политике разрешений Health Connect, включая требования Limited Use. Данные о здоровье никогда не продаются, не используются для рекламы и не передаются третьим лицам.</p>
+
+      <h2>3. Необязательный ИИ-тренер (личный API-ключ)</h2>
+      <p>Если вы самостоятельно введёте свой ключ Google Gemini API и воспользуетесь ИИ-тренером или сканером, ваш запрос (включая сводный контекст восстановления или выбранное фото) отправляется напрямую с устройства в Google Gemini API. Gryp не использует промежуточный сервер и не хранит ваш ключ или переписку. На поддерживаемых устройствах iOS локальная обработка через Apple Intelligence выполняется на устройстве.</p>
+
+      <h2>4. Камера и фотогалерея</h2>
+      <p>Доступ к камере и фото используется только по вашему действию для распознавания тренажёров, импорта программы или фото прогресса. Фотографии не загружаются на серверы Gryp.</p>
+
+      <h2>5. Управление и удаление данных</h2>
+      <ul>
+        <li>Отозвать доступ к Health Connect / Apple HealthKit, камере или фото можно в любой момент в системных настройках устройства.</li>
+        <li>Удалить тренировки, замеры и программы можно внутри приложения; удаление приложения полностью стирает локальную базу данных.</li>
+      </ul>
+
+      <h2>6. Конфиденциальность детей</h2>
+      <p>Gryp не предназначен для детей младше 13 лет и не собирает их персональные данные.</p>
+
+      <h2>7. Контакты</h2>
+      <p>По вопросам конфиденциальности пишите на: <strong>mar4_39@mail.ru</strong>.</p>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('ru')) {
+      setLang('ru');
+    }
+  </script>
+</body>
+</html>
